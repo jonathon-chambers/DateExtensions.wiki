@@ -18,8 +18,8 @@ Return [[Home|home]]
     * [startOfLastQ()](#startOfLastQ)
     * [endOfLastQ()](#endOfLastQ)
 * [Quarter helper methods](#qHelpMeth)
-    * [prettyQYear()](#prettyQYear)
     * [prettyQ()](#prettyQ)
+    * [prettyQYear()](#prettyQYear)
 * [Additional References](#addRef)
 
 # Method Reference
